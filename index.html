@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./css/main.css">
+</head>
+<body>
+    <header class="header">
+        <div class="menu-overlay"></div>
+        <div class="container">
+            <div class="top-bar">
+
+                <img src="./images/first-screen__logo.svg" alt="logo">
+
+                <div class="burger" id="burger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                  </div>
+            
+                  <!-- Навигация -->
+                  <nav id="nav">
+                    <a href="">Про комплекси</a>
+                    <a href="">Район</a>
+                    <a href="">Каталог квартир</a>
+                    <a href="">Іпотека</a>
+                    <a href="">Контакти</a>
+                  </nav>
+            
+                 
+            </div>
+
+            <div class="header-mid">
+                <h3>Жилий комплекс в історичному центрі</h3>
+                <img class="img-mouse" src="./images/header/mouse.svg" alt="mouseIMG">
+                <div class="head-info">
+                    <div class="info">
+                        <img src="./images/header/map.svg" alt="mapIMG">
+                        <p>вулиця Межигірська, 78</p>
+                    </div>
+
+                    <div class="info">
+                        <img src="./images/header/phone.svg" alt="phoneIMG">
+                        <p>+38 (063) 652-26-18</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="benefits">
+                <div class="benefit">
+                    <img src="./images/benefits/bench.svg" alt="IMGBench">
+                    <p>Поряд істоичні парки та сквери</p>
+                </div>
+                <div class="benefit">
+                    <img src="./images/benefits/building.svg" alt="IMGbuilding">
+                    <p>Повністю облаштований</p>
+                </div>
+                <div class="benefit">
+                    <img src="./images/benefits//fountain.svg" alt="IMGfountain">
+                    <p>10 фонтанів на території</p>
+                </div>
+                <div class="benefit">
+                    <img src="./images/benefits/bicycle.svg" alt="IMGbicycle">
+                    <p>6 км велодоріжок</p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="main">
+    <div class="container">
+        <h3>Наші квартири</h3>
+        <div class="apartments">
+            <div class="apartment">
+                <img src="./images/apartments/01.jpg" alt="">
+                <p>Пентхаус “Loft Олімп”</p>
+            </div>
+            <div class="apartment">
+                <img src="./images/apartments/02.jpg" alt="">
+                <p>Апартаменти “Nice Loft”</p>
+            </div>
+            <div class="apartment">
+                <img src="./images/apartments/03.jpg" alt="">
+                <p>Апартаменти “Loft Studio”</p>
+            </div>
+            <div class="apartment">
+                <img src="./images/apartments/04.jpg" alt="">
+                <p>Loft квартира “Престиж”</p>
+            </div>
+        </div>
+    </div>
+    
+        <div class="cta">
+            <h3>Бажаєте подивитись?</h3>
+            <div class="cform">
+                <p>ЖК LoftHouse - це проект бізнес-класу, розташований в центрі міста, на вулиці Межигірська, 78. Комплекс пропонує своїм мешканцям квартири площею
+                     від 40 до 170 кв. м. У будівлі буде три секції, в яких розміститься лише 56 квартир.</p>
+                <form action="/submit" method="post">
+                    <input type="text" id="name" name="name" placeholder="Ваше ім’я">
+                    <input type="text" id="name" name="name" placeholder="Ваш телефон">
+                    <p>*Ми нікому не передаємо ваші дані.
+                        І не зберігаємо ваш номер у базу.</p>
+                    <button type="submit">Подивитись район</button>
+                  </form>
+            </div>
+        </div>
+
+    <div class="container">
+        <div class="video">
+            <div class="videoIMG"><img src="./images/video/video.jpg" alt="IMGvideo"></div>
+            
+            <div class="playBTN"><img  src="./images/video/play-button.svg" alt="playBTN"></div>
+            
+        </div>
+
+        <h3>Район на карті</h3>
+
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2561.381814013462!2d19.93236189112205!3d50.06041074194677!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47165b120ad3d403%3A0xe11ece6f97daba67!2sRestauracja%20Wierzynek!5e0!3m2!1suk!2spl!4v1748642072634!5m2!1suk!2spl"
+         class="map" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+         
+        <h3>Є питання?</h3>
+        <div class="lookForm">
+            <form action="/submit" method="post">
+                <p>*Ми нікому не передаємо ваші дані.
+                    І не зберігаємо ваш номер у базу.</p>
+                <input type="text" id="name" name="name" placeholder="Ваше ім’я">
+                <input type="text" id="name" name="name" placeholder="Ваш телефон">
+                <button type="submit">Подивитись район</button>
+            </form>
+        </div>
+    </div>
+    </main>
+
+    <footer style="background-color: #2D343C;">
+        <div class="container">
+            <div class="footer">
+                <img src="./images/first-screen__logo.svg" alt="logo">
+                <ul>
+                    <li>Про комплекс</li>
+                    <li>Район</li>
+                    <li>Каталог квартир</li>
+                    <li>Іпотека</li>
+                    <li>Контакти</li>
+                </ul>
+                <ul>
+                    <li>Поселення та переїзд</li>
+                    <li>Сервісні послуги</li>
+                    <li>Екологічна стійкість</li>
+                    <li>Інвестиційні можливості</li>
+                    <li>Програма лояльності</li>
+                </ul>
+                <ul>
+                    <li>Адреса: вулиця Межигірська, 78</li>
+                    <li>Телефон: +38 (063) 652-26-18</li>
+                    <li>Відділ продажів: 10:00 - 20:00</li>
+                    <li>E-mail: <span>vip@lofthouse.ua</span></li>
+                    <div class="soc"> 
+                        <img src="./images/socials/youtube.svg" alt="YTlogo">
+                        <img src="./images/socials/facebook.svg" alt="FBlogo">
+                        <img src="./images/socials/instagram.svg" alt="INSTlogo">
+                    </div>
+                
+                </ul>
+            </div>
+        </div>
+    </footer>
+</body>
+<script src="./js/main.js"></script>
+</html>
